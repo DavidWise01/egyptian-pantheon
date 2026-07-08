@@ -9,5 +9,12 @@
   "seal": "One cosmos, many faces — sun and order and death and chaos — and a translation so true that Ra became Helios, Thoth became Hermes, and Isis became the mother of the whole Mediterranean.",
   "seal_sha256": "0baae8d28bcc4c7c431a4a3a78fdc2bb9158c835c51d0f58f2900779cdd50fae",
   "license": "CC-BY-ND-4.0",
-  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+  "attribution": "ROOT0-ATTRIBUTION-v1.0",
+  "chain": {
+    "index": 696,
+    "prev": "2547c5224b5841e6a3b5947cce0bcebd23ca4ab0e2c5d855062a059a0c417875",
+    "link": "4be76c3fe87a49fbcd78f176ce8c6ec136c9dea283a6dd5ccd2120c5e1a07b6e",
+    "head": "3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90",
+    "chain": "ROOT0-DLW-CHAIN-v1"
+  }
 }
