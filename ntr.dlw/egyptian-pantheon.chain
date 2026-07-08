@@ -4,6 +4,6 @@ slug  : egyptian-pantheon
 seal  : 0baae8d28bcc4c7c431a4a3a78fdc2bb9158c835c51d0f58f2900779cdd50fae
 prev  : 2547c5224b5841e6a3b5947cce0bcebd23ca4ab0e2c5d855062a059a0c417875
 link  : 4be76c3fe87a49fbcd78f176ce8c6ec136c9dea283a6dd5ccd2120c5e1a07b6e
-head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
